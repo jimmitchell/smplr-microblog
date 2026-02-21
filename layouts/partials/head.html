@@ -4,10 +4,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
   <meta name="view-transition" content="same-origin" />
   <title>{{ block "title" . }}{{ if .IsHome }}{{ .Site.Title }}{{ else if .Title }}{{ trim (.Title | plainify) " " }} | {{ .Site.Title }}{{ else }}{{ delimit (split (.Summary | plainify) " " | first 5) " " }} … | {{ .Site.Title }}{{ end }}{{ end }}</title>
-  <link rel="preload" href="/fonts/GT-W-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-  <link rel="preload" href="/fonts/GT-W-Regular-Oblique.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-  <link rel="preload" href="/fonts/GT-W-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
-  <link rel="preload" href="/fonts/GT-W-Bold-Oblique.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+  <link rel="preload" href="/fonts/ProximaNova-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+  <link rel="preload" href="/fonts/ProximaNova-Italic.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+  <link rel="preload" href="/fonts/ProximaNova-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+  <link rel="preload" href="/fonts/ProximaNova-BoldItalic.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+  <link rel="preload" href="/fonts/ProximaNova-Semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+  <link rel="preload" href="/fonts/ProximaNova-SemiboldItalic.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
   <meta property="og:title" content="{{ or .Title .Site.Title | truncate 55 | plainify }}">
   <meta name="twitter:title" content="{{ or .Title .Site.Title | plainify }}">
   <meta name="twitter:card" content="summary">
